@@ -1,0 +1,7 @@
+# Firebase
+firebase-functions
+
+# Google Cloud & AI
+google-cloud-firestore
+google-cloud-documentai
+langchain-text-splitters
